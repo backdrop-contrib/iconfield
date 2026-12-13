@@ -1,0 +1,5 @@
+Failed to parse oxlint configuration file.
+
+  x Failed to parse oxlint config /var/www/bdropdev/html/modules/iconfield/.oxlintrc.json.
+  | EOF while parsing a value at line 1 column 0
+
