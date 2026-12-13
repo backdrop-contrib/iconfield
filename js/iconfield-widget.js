@@ -9,12 +9,12 @@
   Backdrop.behaviors.iconfieldDialogInsert = {
     attach: function () {
       // Park info to use with 'iconfield:dialogsave'.
-      $('a.iconbrowser-opener').once('iconbrowser-opener').on('click', function (event) {
+      $('a.iconbrowser-opener').once('iconbrowser-opener').on('click', function () {
         Backdrop.settings.iconfieldInsertTarget = $(this).data('insert-id');
       });
 
       // "Remove" button functionality.
-      $('button.icon-remove').once('icon-remove').on('click', function (event) {
+      $('button.icon-remove').once('icon-remove').on('click', function () {
         const $parent = $(this).closest('.iconfield-wrapper');
         $parent.find('.iconbrowser-target').val('');
         $parent.find('.iconfield-icon-key').html('');
