@@ -6,7 +6,7 @@
 
   "use strict";
 
-  Backdrop.ajax.prototype.commands.iconFieldDialogSave = function (ajax, response, status) {
+  Backdrop.ajax.prototype.commands.iconFieldDialogSave = function (ajax, response, _status) {
     $(window).trigger('iconfield:dialogsave', [response.values]);
   };
 
@@ -25,7 +25,7 @@
       }
       return submit;
     },
-    attach: function (context) {
+    attach: function () {
       // A11Y, keyboard nav and aria roles.
       $('.icon-browser-list').once('browser-list-a11y', function () {
         $(this).attr({
@@ -63,7 +63,7 @@
             $(this).attr('aria-selected', 'true');
             $('input[name="selected_icon"]').val(this.dataset.iconName);
           })
-          .on('dblclick', function (event) {
+          .on('dblclick', function () {
             // Double click selects and submits on one go.
             $('input[name="selected_icon"]').val(this.dataset.iconName);
             $('.ui-dialog-buttonset .button-primary').trigger('click');
