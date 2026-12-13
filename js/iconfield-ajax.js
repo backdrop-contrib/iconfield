@@ -52,7 +52,7 @@
       $('.icon-browser-list').once('browser-list-events', function () {
         $(this).find('[data-icon-name]').each(function () {
           $(this).on('click keydown', function (event) {
-            if (event.type === 'keydown' && event.which !== 13) {
+            if (event.type == 'keydown' && event.which !== 13) {
               return;
             }
             // Already selected, second "enter" submits.
